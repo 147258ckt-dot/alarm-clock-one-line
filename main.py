@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Okay, I'm up — in spirit. My body just filed for a nine-minute extension."
+LINE = "Snooze. Nine more minutes and I'll go to bed early tonight, like I promised yesterday."
 
 
 def main() -> None:
